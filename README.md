@@ -34,6 +34,14 @@ Models were tested with rolling-origin validation on 2022–2025, each trained o
 
 **Result:** replacing monthly averages with a smooth seasonal curve improved AR(1) to about 3% better than naive. ARIMA's further gain is too small to matter, so smooth AR(1) is the chosen model. These years were also used to choose it, so it still needs a test on new data.
 
+## Final test on 2026
+
+| Model | MAE (°C) |
+|---|---|
+| Naive | 0.549 |
+| AR(1), smooth season | 0.562 |
+
+The model chosen on 2022–2025 did not beat the naive forecast on unseen data. For one-day-ahead temperature in Phnom Penh, "same as yesterday" is very hard to improve on with these methods.
 ## Next
 
 - Test on 2026 once the data is complete.
